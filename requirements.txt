@@ -1,0 +1,40 @@
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# Deep Learning
+tensorflow>=2.13
+keras
+torch
+torchvision
+
+# Computer Vision
+opencv-python
+Pillow
+
+# Pose Estimation (AlphaPose dependencies)
+cython
+pyyaml
+scipy
+tqdm
+ninja
+
+# SAM (Segment Anything)
+segment-anything
+
+# Ensemble Model
+xgboost
+
+# Utilities
+joblib
+pickle5
+
+# Jupyter
+notebook
+ipykernel
+
+# Visualization
+plotly
